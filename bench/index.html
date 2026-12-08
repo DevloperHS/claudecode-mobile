@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Model Casting Call</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="banner">SAMPLE DATA: fictional models and invented numbers. Not real benchmarks or prices.</div>
+<main>
+<h1>Model Casting Call</h1>
+<textarea id="task" rows="3" placeholder="Describe your task, e.g. Extract fields from 5,000 scanned invoices cheaply"></textarea>
+<section id="role" class="role"></section>
+<div id="chips" class="chips" aria-label="Weights"></div>
+<p class="hint">Tap a chip to weight it up. Shift-click, right-click or long-press to weight it down.</p>
+<label class="budget">Budget cap per run: <output id="capOut"></output>
+<input id="cap" type="range" min="0" max="100" value="100"></label>
+<ol id="cards" class="cards"></ol>
+</main>
+<script type="module" src="src/app.js"></script>
+</body></html>
