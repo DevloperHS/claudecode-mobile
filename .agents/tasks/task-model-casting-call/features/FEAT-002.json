@@ -1,0 +1,18 @@
+{
+ "id": "FEAT-002",
+ "type": "feat",
+ "description": "Replace sample data with real sourced data (OpenRouter + LMArena), derive skill profiles, support null skills",
+ "status": "completed",
+ "steps": [
+  "bench/scripts/refresh-data.js fetches OpenRouter models, OpenRouter model page endpoint stats, LMArena text+vision leaderboard rows; writes data/models.json and data/models.data.js",
+  "data/mapping.json: reviewed OpenRouter id to LMArena name pairing (23 models)",
+  "src/derive.js: deterministic min-max skill profiles; null when unsourced",
+  "src/scoring.js: null skills excluded, score renormalised; UI shows n/a, source links, retrieval date",
+  "Tests: fixtures separated, derive tests, models.json integrity test",
+  "Removed all SAMPLE/fictional labels (banner, cards, DATA_NOTE, README, script header)"
+ ],
+ "acceptance_criteria": ["cd bench && node --test passes", "no invented numbers in shipped data"],
+ "verification": ["cd bench && node --test", "serve and curl index and data files"],
+ "blocked_reason": null,
+ "findings": "OpenRouter /endpoints API returns null latency/throughput without a key, so they are read from per-endpoint stats embedded in the model page (request-weighted median of p50). LMArena via datasets-server rate-limits (429) bursts; the script retries with backoff. artificialanalysis.ai (410) and lmarena.ai were not used. Missing: LMArena vision rating for gemini-4-carbon, gemini-4-hydrogen, claude-haiku-5.5, kimi-k3.1-pro. Proxies: extraction=instruction_following, privacy=open weights. 17 tests pass."
+}

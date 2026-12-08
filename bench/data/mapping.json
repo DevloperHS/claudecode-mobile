@@ -1,0 +1,28 @@
+{
+  "_note": "Reviewed by hand. Each entry pairs one OpenRouter model id with one LMArena (lmarena-ai/leaderboard-dataset) model_name. LMArena lists reasoning-effort/quantization variants separately; the variant named here is the one chosen to represent the OpenRouter model. Names were read from the live sources, not from memory.",
+  "models": [
+    { "openrouterId": "google/gemini-4-carbon", "lmarenaName": "Gemini 4 Carbon (High)" },
+    { "openrouterId": "google/gemini-4-hydrogen", "lmarenaName": "Gemini 4 Hydrogen (High)" },
+    { "openrouterId": "google/gemini-3.8-flash", "lmarenaName": "Gemini 3.8 Flash (High)" },
+    { "openrouterId": "google/gemma-4-31b-it", "lmarenaName": "Gemma 4 31B" },
+    { "openrouterId": "anthropic/claude-opus-5.5", "lmarenaName": "Claude Opus 5.5 (High)" },
+    { "openrouterId": "anthropic/claude-fable-5.1", "lmarenaName": "Claude Fable 5.1 (Max)" },
+    { "openrouterId": "anthropic/claude-sonnet-5.5", "lmarenaName": "Claude Sonnet 5.5 (xHigh)" },
+    { "openrouterId": "anthropic/claude-haiku-5.5", "lmarenaName": "Claude Haiku 5.5 (High)" },
+    { "openrouterId": "openai/gpt-6.1-sol", "lmarenaName": "GPT-6.1 Sol (Max)" },
+    { "openrouterId": "openai/gpt-6-luna", "lmarenaName": "GPT-6 Luna (Max)" },
+    { "openrouterId": "openai/gpt-oss-120b", "lmarenaName": "gpt-oss-120b" },
+    { "openrouterId": "x-ai/grok-4.7", "lmarenaName": "Grok 4.7 (xHigh)" },
+    { "openrouterId": "x-ai/grok-4.5", "lmarenaName": "Grok 4.5" },
+    { "openrouterId": "qwen/qwen3.8-max-0902", "lmarenaName": "Qwen3.8-Max", "note": "LMArena name has no snapshot date; matched to the 0902 snapshot, the only non-prime Qwen3.8 Max on OpenRouter." },
+    { "openrouterId": "qwen/qwen3.8-27b", "lmarenaName": "Qwen3.8-27B" },
+    { "openrouterId": "moonshotai/kimi-k3.1-pro", "lmarenaName": "Kimi K3.1 Pro (Max)" },
+    { "openrouterId": "z-ai/glm-5.3-flash", "lmarenaName": "GLM-5.3-Flash" },
+    { "openrouterId": "deepseek/deepseek-v4.1-flash", "lmarenaName": "DeepSeek-V4.1-Flash-20260910 (Max)", "note": "OpenRouter created date 2026-09-10 matches the 20260910 snapshot in the LMArena name." },
+    { "openrouterId": "xiaomi/mimo-v2.6-pro", "lmarenaName": "MiMo-V2.6-Pro" },
+    { "openrouterId": "mistralai/mistral-large-4-0", "lmarenaName": "Mistral Large 4" },
+    { "openrouterId": "mistralai/mistral-large-2512", "lmarenaName": "Mistral Large 3" },
+    { "openrouterId": "meta-llama/llama-4-maverick", "lmarenaName": "Llama 4 Maverick 17B 128E Instruct" },
+    { "openrouterId": "nvidia/nemotron-3-ultra-550b-a55b", "lmarenaName": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)", "note": "LMArena evaluated the NVFP4 quantization; OpenRouter lists the BF16 weights." }
+  ]
+}

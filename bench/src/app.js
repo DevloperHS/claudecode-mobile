@@ -1,9 +1,10 @@
-import { MODELS, SKILLS } from '../data/models.js';
+import { MODELS, SKILLS, DATA_NOTE, SOURCES, RETRIEVED_AT } from '../data/models.js';
+import { PROFILE_BASIS } from './derive.js';
 import { analyzeTask } from './analyzer.js';
-import { CHIPS, MIN_LEVEL, MAX_LEVEL, applyChips, rank, buildWhy, costPerRun } from './scoring.js';
+import { CHIPS, MIN_LEVEL, MAX_LEVEL, applyChips, rank, buildWhy, costPerRun, missingSkills, val, ASSUMED_TOKENS } from './scoring.js';
 
 const $ = id => document.getElementById(id);
-const maxCost = Math.max(...MODELS.map(costPerRun));
+const maxCost = Math.max(...MODELS.map(costPerRun).filter(c => c !== null));
 const levels = {};
 let role = analyzeTask('');
 const prevTops = new Map();
@@ -45,10 +46,21 @@ function renderCards() {
   for (const r of ranked) {
     const li = document.createElement('li');
     li.className = 'card'; li.dataset.id = r.model.id;
-    li.innerHTML = '<div class="top"><strong></strong><span class="score"></span></div><div class="why"></div><div class="b"></div>';
-    li.querySelector('strong').textContent = `${r.model.name} (${r.model.tier}, sample)`;
+    li.innerHTML = '<div class="top"><strong></strong><span class="score"></span></div><div class="why"></div><div class="src"></div><div class="b"></div>';
+    li.querySelector('strong').textContent = r.model.name + (r.model.openWeights ? ' (open weights)' : '');
+    li.querySelector('strong').title = r.model.vendor ? `Vendor: ${r.model.vendor}` : '';
     li.querySelector('.score').textContent = `${Math.round(r.score)}`;
     li.querySelector('.why').textContent = buildWhy(r.model, weights);
+    const miss = missingSkills(r.model, weights);
+    const src = li.querySelector('.src');
+    src.append(`Data from ${r.model.retrievedAt.slice(0, 10)}: `);
+    for (const [label, url] of [['OpenRouter', r.model.openrouterUrl], ['LMArena', SOURCES.lmarena]]) {
+      const a = document.createElement('a'); a.href = url; a.textContent = label; a.target = '_blank'; a.rel = 'noopener';
+      a.title = label === 'LMArena' ? `Rated as "${r.model.lmarenaName}"` : r.model.sources.join('\n');
+      src.append(a, ' ');
+    }
+    if (miss.length) { const n = document.createElement('span'); n.className = 'na'; n.textContent = `n/a (no source, left out of score): ${miss.join(', ')}`; src.append(n); }
+    li.title = SKILLS.map(k => `${k}: ${val(r.model, k) === null ? 'n/a' : Math.round(val(r.model, k) * 100)}  (${PROFILE_BASIS[k]})`).join('\n');
     for (const bd of r.badges) { const s = document.createElement('span'); s.className = 'badge ' + bd.kind; s.textContent = bd.text; li.querySelector('.b').append(s); }
     ol.append(li);
   }
@@ -59,6 +71,7 @@ function renderCards() {
   }
 }
 
+$('provenance').textContent = `${DATA_NOTE} Per-run cost assumes ${ASSUMED_TOKENS.input} input and ${ASSUMED_TOKENS.output} output tokens. Skill scores (0-100) are min-max normalised across the models shown; speed is OpenRouter p50 throughput, extraction is proxied by LMArena instruction following, privacy by open weights. "n/a" means no source exists, so that skill is ignored for the model.`;
 $('task').addEventListener('input', e => { role = analyzeTask(e.target.value); renderRole(); renderCards(); });
 $('cap').addEventListener('input', renderCards);
 renderRole(); renderChips(); renderCards();

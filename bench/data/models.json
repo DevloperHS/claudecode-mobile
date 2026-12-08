@@ -1,0 +1,2660 @@
+{
+  "retrievedAt": "2026-12-08T21:01:38.573Z",
+  "sources": {
+    "openrouter": "https://openrouter.ai/api/v1/models",
+    "openrouterEndpoints": "https://openrouter.ai/api/v1/models/{id}/endpoints",
+    "lmarena": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+  },
+  "models": [
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "openrouterUrl": "https://openrouter.ai/google/gemini-4-carbon",
+      "lmarenaName": "Gemini 4 Carbon (High)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 4,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 20,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "audio",
+            "file",
+            "image",
+            "text",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 6919,
+          "source": "https://openrouter.ai/google/gemini-4-carbon",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 7 of 7 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 35,
+          "source": "https://openrouter.ai/google/gemini-4-carbon",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 7 of 7 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1550.6,
+            "rank": 1,
+            "voteCount": 2658,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Carbon (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1563.4,
+            "rank": 1,
+            "voteCount": 1059,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Carbon (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1535.1,
+            "rank": 1,
+            "voteCount": 1006,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Carbon (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1539.3,
+            "rank": 1,
+            "voteCount": 1415,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Carbon (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": null,
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "LMArena vision/overall has no row for \"Gemini 4 Carbon (High)\""
+        }
+      }
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "openrouterUrl": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "lmarenaName": "Gemini 4 Hydrogen (High)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 1.5,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 7.5,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "audio",
+            "file",
+            "image",
+            "text",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 2670,
+          "source": "https://openrouter.ai/google/gemini-4-hydrogen",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 7 of 7 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 99,
+          "source": "https://openrouter.ai/google/gemini-4-hydrogen",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 7 of 7 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1518,
+            "rank": 10,
+            "voteCount": 3006,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Hydrogen (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1512.4,
+            "rank": 15,
+            "voteCount": 1075,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Hydrogen (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1509.6,
+            "rank": 7,
+            "voteCount": 1025,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Hydrogen (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1514.9,
+            "rank": 9,
+            "voteCount": 1689,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 4 Hydrogen (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": null,
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "LMArena vision/overall has no row for \"Gemini 4 Hydrogen (High)\""
+        }
+      }
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "vendor": "Google",
+      "openrouterUrl": "https://openrouter.ai/google/gemini-3.8-flash",
+      "lmarenaName": "Gemini 3.8 Flash (High)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.825,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 4.125,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "video",
+            "file",
+            "audio"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 2185,
+          "source": "https://openrouter.ai/google/gemini-3.8-flash",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 7 of 7 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 81,
+          "source": "https://openrouter.ai/google/gemini-3.8-flash",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 7 of 7 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1509.9,
+            "rank": 13,
+            "voteCount": 49069,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 3.8 Flash (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1509.4,
+            "rank": 17,
+            "voteCount": 19012,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 3.8 Flash (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1495,
+            "rank": 9,
+            "voteCount": 17288,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 3.8 Flash (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1494.6,
+            "rank": 13,
+            "voteCount": 27665,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemini 3.8 Flash (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1315.7,
+            "rank": 6,
+            "voteCount": 10812,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Gemini 3.8 Flash (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "vendor": "Google",
+      "openrouterUrl": "https://openrouter.ai/google/gemma-4-31b-it",
+      "lmarenaName": "Gemma 4 31B",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.4,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 262144,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "image",
+            "text",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "google/gemma-4-31B-it",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 518,
+          "source": "https://openrouter.ai/google/gemma-4-31b-it",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 18 of 18 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 80,
+          "source": "https://openrouter.ai/google/gemma-4-31b-it",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 18 of 18 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1447.7,
+            "rank": 86,
+            "voteCount": 3554,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemma 4 31B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1459.3,
+            "rank": 91,
+            "voteCount": 1407,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemma 4 31B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1415.1,
+            "rank": 80,
+            "voteCount": 971,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemma 4 31B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1433.5,
+            "rank": 75,
+            "voteCount": 1796,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Gemma 4 31B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1279.2,
+            "rank": 37,
+            "voteCount": 42173,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Gemma 4 31B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "openrouterUrl": "https://openrouter.ai/anthropic/claude-opus-5.5",
+      "lmarenaName": "Claude Opus 5.5 (High)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 4,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 20,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1000000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 2766,
+          "source": "https://openrouter.ai/anthropic/claude-opus-5.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 10 of 10 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 76,
+          "source": "https://openrouter.ai/anthropic/claude-opus-5.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 10 of 10 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1531.2,
+            "rank": 4,
+            "voteCount": 11906,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Opus 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1542.8,
+            "rank": 3,
+            "voteCount": 4152,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Opus 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1532.5,
+            "rank": 2,
+            "voteCount": 4561,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Opus 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1533.4,
+            "rank": 4,
+            "voteCount": 6613,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Opus 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1320.7,
+            "rank": 3,
+            "voteCount": 6457,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Claude Opus 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-fable-5.1",
+      "name": "Claude Fable 5.1",
+      "vendor": "Anthropic",
+      "openrouterUrl": "https://openrouter.ai/anthropic/claude-fable-5.1",
+      "lmarenaName": "Claude Fable 5.1 (Max)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 10,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 50,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1000000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 3296,
+          "source": "https://openrouter.ai/anthropic/claude-fable-5.1",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 3 of 3 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 67,
+          "source": "https://openrouter.ai/anthropic/claude-fable-5.1",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 3 of 3 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1527.3,
+            "rank": 5,
+            "voteCount": 13364,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Fable 5.1 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1528.1,
+            "rank": 10,
+            "voteCount": 4418,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Fable 5.1 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1515.1,
+            "rank": 5,
+            "voteCount": 5251,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Fable 5.1 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1521.8,
+            "rank": 5,
+            "voteCount": 6996,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Fable 5.1 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1320.8,
+            "rank": 2,
+            "voteCount": 7598,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Claude Fable 5.1 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "openrouterUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+      "lmarenaName": "Claude Sonnet 5.5 (xHigh)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 10,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1000000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 1267,
+          "source": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 10 of 10 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 113,
+          "source": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 10 of 10 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1485.4,
+            "rank": 29,
+            "voteCount": 11014,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Sonnet 5.5 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1499.6,
+            "rank": 28,
+            "voteCount": 3993,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Sonnet 5.5 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1464.6,
+            "rank": 27,
+            "voteCount": 4128,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Sonnet 5.5 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1482.6,
+            "rank": 21,
+            "voteCount": 6018,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Sonnet 5.5 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1285.4,
+            "rank": 31,
+            "voteCount": 5903,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Claude Sonnet 5.5 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "openrouterUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+      "lmarenaName": "Claude Haiku 5.5 (High)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.1,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.5,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1000000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 1291,
+          "source": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 10 of 10 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 166,
+          "source": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 10 of 10 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1415.9,
+            "rank": 147,
+            "voteCount": 11759,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Haiku 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1452.2,
+            "rank": 106,
+            "voteCount": 4369,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Haiku 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1334.6,
+            "rank": 194,
+            "voteCount": 4250,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Haiku 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1408.4,
+            "rank": 116,
+            "voteCount": 6589,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Claude Haiku 5.5 (High)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": null,
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "LMArena vision/overall has no row for \"Claude Haiku 5.5 (High)\""
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "vendor": "OpenAI",
+      "openrouterUrl": "https://openrouter.ai/openai/gpt-6.1-sol",
+      "lmarenaName": "GPT-6.1 Sol (Max)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 10,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1050000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "file",
+            "image",
+            "text"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 3460,
+          "source": "https://openrouter.ai/openai/gpt-6.1-sol",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 12 of 12 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 38,
+          "source": "https://openrouter.ai/openai/gpt-6.1-sol",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 12 of 12 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1467.5,
+            "rank": 53,
+            "voteCount": 9966,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6.1 Sol (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1490.4,
+            "rank": 40,
+            "voteCount": 3504,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6.1 Sol (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1422.6,
+            "rank": 70,
+            "voteCount": 3592,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6.1 Sol (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1465.6,
+            "rank": 41,
+            "voteCount": 5245,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6.1 Sol (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1283.3,
+            "rank": 33,
+            "voteCount": 5555,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "GPT-6.1 Sol (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "openrouterUrl": "https://openrouter.ai/openai/gpt-6-luna",
+      "lmarenaName": "GPT-6 Luna (Max)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.1,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.5,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1050000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "file",
+            "image",
+            "text"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 1618,
+          "source": "https://openrouter.ai/openai/gpt-6-luna",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 12 of 12 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 88,
+          "source": "https://openrouter.ai/openai/gpt-6-luna",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 12 of 12 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1408.6,
+            "rank": 161,
+            "voteCount": 75066,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6 Luna (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1433.7,
+            "rank": 139,
+            "voteCount": 27621,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6 Luna (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1360.5,
+            "rank": 162,
+            "voteCount": 27215,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6 Luna (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1403.9,
+            "rank": 128,
+            "voteCount": 41017,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GPT-6 Luna (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1210.9,
+            "rank": 90,
+            "voteCount": 8456,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "GPT-6 Luna (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "vendor": "OpenAI",
+      "openrouterUrl": "https://openrouter.ai/openai/gpt-oss-120b",
+      "lmarenaName": "gpt-oss-120b",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.09,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.36,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 131072,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "openai/gpt-oss-120b",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 245,
+          "source": "https://openrouter.ai/openai/gpt-oss-120b",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 20 of 20 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 189,
+          "source": "https://openrouter.ai/openai/gpt-oss-120b",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 20 of 20 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1363.2,
+            "rank": 207,
+            "voteCount": 14633,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "gpt-oss-120b"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1379.4,
+            "rank": 205,
+            "voteCount": 6387,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "gpt-oss-120b"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1274.6,
+            "rank": 251,
+            "voteCount": 3885,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "gpt-oss-120b"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1317.8,
+            "rank": 226,
+            "voteCount": 7835,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "gpt-oss-120b"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": null,
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "LMArena vision/overall has no row for \"gpt-oss-120b\""
+        }
+      }
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "name": "Grok 4.7",
+      "vendor": "SpaceXSI",
+      "openrouterUrl": "https://openrouter.ai/x-ai/grok-4.7",
+      "lmarenaName": "Grok 4.7 (xHigh)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 6,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 500000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 1296,
+          "source": "https://openrouter.ai/x-ai/grok-4.7",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 6 of 6 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 86,
+          "source": "https://openrouter.ai/x-ai/grok-4.7",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 6 of 6 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1415.4,
+            "rank": 149,
+            "voteCount": 16277,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.7 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1424.2,
+            "rank": 155,
+            "voteCount": 5720,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.7 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1383,
+            "rank": 135,
+            "voteCount": 6068,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.7 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1402.9,
+            "rank": 133,
+            "voteCount": 8808,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.7 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1230.3,
+            "rank": 81,
+            "voteCount": 8429,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Grok 4.7 (xHigh)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "x-ai/grok-4.5",
+      "name": "Grok 4.5",
+      "vendor": "SpaceXSI",
+      "openrouterUrl": "https://openrouter.ai/x-ai/grok-4.5",
+      "lmarenaName": "Grok 4.5",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 6,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 500000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 1929,
+          "source": "https://openrouter.ai/x-ai/grok-4.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 2 of 2 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 60,
+          "source": "https://openrouter.ai/x-ai/grok-4.5",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 2 of 2 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1461.9,
+            "rank": 59,
+            "voteCount": 25998,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.5"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1474.2,
+            "rank": 67,
+            "voteCount": 10840,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.5"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1441.8,
+            "rank": 47,
+            "voteCount": 8042,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.5"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1445.7,
+            "rank": 59,
+            "voteCount": 14183,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Grok 4.5"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1287.8,
+            "rank": 30,
+            "voteCount": 13896,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Grok 4.5"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3.8-max-0902",
+      "name": "Qwen3.8 Max (0902)",
+      "vendor": "Qwen",
+      "openrouterUrl": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+      "lmarenaName": "Qwen3.8-Max",
+      "mappingNote": "LMArena name has no snapshot date; matched to the 0902 snapshot, the only non-prime Qwen3.8 Max on OpenRouter.",
+      "fields": {
+        "pricePer1MIn": {
+          "value": 2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 6,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1000000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": false,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": null,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "OpenRouter lists no hugging_face_id"
+        },
+        "latencyMs": {
+          "value": 2266,
+          "source": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 2 of 2 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 36,
+          "source": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 2 of 2 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1499.8,
+            "rank": 18,
+            "voteCount": 26794,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-Max"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1502.7,
+            "rank": 24,
+            "voteCount": 10866,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-Max"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1483.4,
+            "rank": 17,
+            "voteCount": 8465,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-Max"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1483.8,
+            "rank": 19,
+            "voteCount": 14442,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-Max"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1307.5,
+            "rank": 12,
+            "voteCount": 11466,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Qwen3.8-Max"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "name": "Qwen3.8 27B",
+      "vendor": "Qwen",
+      "openrouterUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
+      "lmarenaName": "Qwen3.8-27B",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.06,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 1.96,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1024000,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "Qwen/Qwen3.8-27B",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 452,
+          "source": "https://openrouter.ai/qwen/qwen3.8-27b",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 24 of 24 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 111,
+          "source": "https://openrouter.ai/qwen/qwen3.8-27b",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 24 of 24 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1457.8,
+            "rank": 65,
+            "voteCount": 24120,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-27B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1480.7,
+            "rank": 62,
+            "voteCount": 9898,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-27B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1379,
+            "rank": 139,
+            "voteCount": 7741,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-27B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1434,
+            "rank": 74,
+            "voteCount": 13153,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Qwen3.8-27B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1273.6,
+            "rank": 42,
+            "voteCount": 11516,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Qwen3.8-27B"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "MoonshotAI",
+      "openrouterUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "lmarenaName": "Kimi K3.1 Pro (Max)",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.253,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 8.1,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "moonshotai/Kimi-K3.1-Pro",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 890,
+          "source": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 35 of 35 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 72,
+          "source": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 35 of 35 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1468.6,
+            "rank": 51,
+            "voteCount": 4545,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Kimi K3.1 Pro (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1487.4,
+            "rank": 46,
+            "voteCount": 1645,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Kimi K3.1 Pro (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1436.8,
+            "rank": 57,
+            "voteCount": 1613,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Kimi K3.1 Pro (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1470.9,
+            "rank": 34,
+            "voteCount": 2413,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Kimi K3.1 Pro (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": null,
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "LMArena vision/overall has no row for \"Kimi K3.1 Pro (Max)\""
+        }
+      }
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "vendor": "Z.ai",
+      "openrouterUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
+      "lmarenaName": "GLM-5.3-Flash",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.105,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.34,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "video"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "zai-org/GLM-5.3-Flash",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 772,
+          "source": "https://openrouter.ai/z-ai/glm-5.3-flash",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 39 of 39 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 101,
+          "source": "https://openrouter.ai/z-ai/glm-5.3-flash",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 39 of 39 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1490.5,
+            "rank": 23,
+            "voteCount": 36417,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GLM-5.3-Flash"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1509.4,
+            "rank": 18,
+            "voteCount": 14221,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GLM-5.3-Flash"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1443.4,
+            "rank": 44,
+            "voteCount": 12384,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GLM-5.3-Flash"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1480,
+            "rank": 25,
+            "voteCount": 19675,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "GLM-5.3-Flash"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1296.4,
+            "rank": 22,
+            "voteCount": 38935,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "GLM-5.3-Flash"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "openrouterUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+      "lmarenaName": "DeepSeek-V4.1-Flash-20260910 (Max)",
+      "mappingNote": "OpenRouter created date 2026-09-10 matches the 20260910 snapshot in the LMArena name.",
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.05,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.48,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 327,
+          "source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 33 of 33 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 157,
+          "source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 33 of 33 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1481.8,
+            "rank": 39,
+            "voteCount": 8628,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "DeepSeek-V4.1-Flash-20260910 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1503.2,
+            "rank": 23,
+            "voteCount": 3693,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "DeepSeek-V4.1-Flash-20260910 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1437.1,
+            "rank": 54,
+            "voteCount": 2774,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "DeepSeek-V4.1-Flash-20260910 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1472.4,
+            "rank": 33,
+            "voteCount": 4704,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "DeepSeek-V4.1-Flash-20260910 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1278.3,
+            "rank": 38,
+            "voteCount": 4195,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "DeepSeek-V4.1-Flash-20260910 (Max)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "vendor": "Xiaomi",
+      "openrouterUrl": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+      "lmarenaName": "MiMo-V2.6-Pro",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.435,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 0.87,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 2167,
+          "source": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 3 of 3 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 38,
+          "source": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 3 of 3 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1512.4,
+            "rank": 12,
+            "voteCount": 2611,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "MiMo-V2.6-Pro"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1534.6,
+            "rank": 5,
+            "voteCount": 1087,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "MiMo-V2.6-Pro"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1471,
+            "rank": 21,
+            "voteCount": 802,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "MiMo-V2.6-Pro"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1494.5,
+            "rank": 14,
+            "voteCount": 1381,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "MiMo-V2.6-Pro"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1265.5,
+            "rank": 49,
+            "voteCount": 1802,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "MiMo-V2.6-Pro"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "vendor": "Mistral",
+      "openrouterUrl": "https://openrouter.ai/mistralai/mistral-large-4-0",
+      "lmarenaName": "Mistral Large 4",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.7,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 2.1,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 1048576,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "mistralai/Mistral-Large-4-1T-A52B",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 3215,
+          "source": "https://openrouter.ai/mistralai/mistral-large-4-0",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 2 of 2 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 83,
+          "source": "https://openrouter.ai/mistralai/mistral-large-4-0",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 2 of 2 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1437.3,
+            "rank": 105,
+            "voteCount": 6882,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 4"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1460.2,
+            "rank": 89,
+            "voteCount": 2529,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 4"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1344.1,
+            "rank": 182,
+            "voteCount": 2532,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 4"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1419,
+            "rank": 97,
+            "voteCount": 3826,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 4"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1245.4,
+            "rank": 69,
+            "voteCount": 4410,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Mistral Large 4"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "mistralai/mistral-large-2512",
+      "name": "Mistral Large 3 2512",
+      "vendor": "Mistral",
+      "openrouterUrl": "https://openrouter.ai/mistralai/mistral-large-2512",
+      "lmarenaName": "Mistral Large 3",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.5,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 1.5,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 262144,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image",
+            "file"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "mistralai/Mistral-Large-3-675B-Instruct-2512",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 655,
+          "source": "https://openrouter.ai/mistralai/mistral-large-2512",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 2 of 2 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 58,
+          "source": "https://openrouter.ai/mistralai/mistral-large-2512",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 2 of 2 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1430.7,
+            "rank": 116,
+            "voteCount": 54106,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 3"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1449.1,
+            "rank": 111,
+            "voteCount": 22203,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 3"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1386.5,
+            "rank": 131,
+            "voteCount": 15986,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 3"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1404.6,
+            "rank": 125,
+            "voteCount": 28616,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Mistral Large 3"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1221.5,
+            "rank": 86,
+            "voteCount": 10064,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Mistral Large 3"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "meta-llama/llama-4-maverick",
+      "name": "Llama 4 Maverick",
+      "vendor": "Meta",
+      "openrouterUrl": "https://openrouter.ai/meta-llama/llama-4-maverick",
+      "lmarenaName": "Llama 4 Maverick 17B 128E Instruct",
+      "mappingNote": null,
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.35,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 1,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 524288,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text",
+            "image"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 513,
+          "source": "https://openrouter.ai/meta-llama/llama-4-maverick",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 1 of 1 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 57,
+          "source": "https://openrouter.ai/meta-llama/llama-4-maverick",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 1 of 1 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1280.6,
+            "rank": 270,
+            "voteCount": 15843,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Llama 4 Maverick 17B 128E Instruct"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1301.4,
+            "rank": 268,
+            "voteCount": 6932,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Llama 4 Maverick 17B 128E Instruct"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1266.2,
+            "rank": 264,
+            "voteCount": 5139,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Llama 4 Maverick 17B 128E Instruct"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1267,
+            "rank": 269,
+            "voteCount": 10482,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "Llama 4 Maverick 17B 128E Instruct"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": {
+            "rating": 1141.6,
+            "rank": 125,
+            "voteCount": 6907,
+            "publishDate": "2026-11-25",
+            "arenaModelName": "Llama 4 Maverick 17B 128E Instruct"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        }
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra",
+      "vendor": "NVIDIA",
+      "openrouterUrl": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+      "lmarenaName": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
+      "mappingNote": "LMArena evaluated the NVFP4 quantization; OpenRouter lists the BF16 weights.",
+      "fields": {
+        "pricePer1MIn": {
+          "value": 0.25,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "pricePer1MOut": {
+          "value": 2,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "contextWindow": {
+          "value": 262144,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "inputModalities": {
+          "value": [
+            "text"
+          ],
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "supportsTools": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "openWeights": {
+          "value": true,
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "huggingFaceId": {
+          "value": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+          "source": "https://openrouter.ai/api/v1/models",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "latencyMs": {
+          "value": 392,
+          "source": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 time to first token over 6 of 6 endpoints, last 30 minutes"
+        },
+        "throughputTps": {
+          "value": 168,
+          "source": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "detail": "request-weighted median of per-endpoint p50 throughput (tokens/s) over 6 of 6 endpoints, last 30 minutes"
+        },
+        "arena_hard_prompts": {
+          "value": {
+            "rating": 1452.3,
+            "rank": 74,
+            "voteCount": 7456,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_coding": {
+          "value": {
+            "rating": 1467.9,
+            "rank": 77,
+            "voteCount": 3138,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_creative_writing": {
+          "value": {
+            "rating": 1400.5,
+            "rank": 106,
+            "voteCount": 2138,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_instruction_following": {
+          "value": {
+            "rating": 1418,
+            "rank": 99,
+            "voteCount": 3820,
+            "publishDate": "2026-11-22",
+            "arenaModelName": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)"
+          },
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z"
+        },
+        "arena_vision": {
+          "value": null,
+          "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/vision/latest",
+          "retrievedAt": "2026-12-08T21:01:38.573Z",
+          "reason": "LMArena vision/overall has no row for \"NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)\""
+        }
+      }
+    }
+  ]
+}
