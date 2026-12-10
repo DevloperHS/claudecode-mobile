@@ -30,8 +30,9 @@ LLM calls per run: `1 + 3 × claims + 1` (17 for 5 claims). A semaphore plus ret
 ## Run it
 
 ```bash
+cd fact-check
 pip install -r requirements.txt
-cp .env.example .env        # fill GROQ_API_KEY and EXA_API_KEY
+cp .env.example .env        # fill GROQ_API_KEY and EXA_API_KEY (stays local, gitignored)
 set -a; source .env; set +a
 uvicorn app.main:app --reload    # open http://localhost:8000
 # or
@@ -45,7 +46,7 @@ No keys yet? `CLAIM_CHECKER_MOCK=1 uvicorn app.main:app` runs with a fake model 
 | Var | Default | Notes |
 |---|---|---|
 | `GROQ_API_KEY` | — | Free key from console.groq.com. Used first if set |
-| `GROQ_MODEL` | `openai/gpt-oss-120b` | Free-tier production model (30 req/min). `openai/gpt-oss-20b` or `llama-3.3-70b-versatile` also work |
+| `GROQ_MODEL` | `openai/gpt-oss-120b` | Production model on Groq's free tier. `openai/gpt-oss-20b` or `llama-3.3-70b-versatile` also work. Check your limits at console.groq.com/settings/limits |
 | `GROQ_WHISPER_MODEL` | `whisper-large-v3-turbo` | Audio transcription |
 | `GEMINI_API_KEY` | — | Free key from Google AI Studio. Used if no Groq key, or `LLM_PROVIDER=gemini` |
 | `GEMINI_MODEL` | `gemini-2.5-flash` | Any model your key can use |
@@ -55,7 +56,7 @@ No keys yet? `CLAIM_CHECKER_MOCK=1 uvicorn app.main:app` runs with a fake model 
 | `EXA_RESULTS` | 4 | Results per agent search |
 | `CLAIM_CHECKER_MOCK` | 0 | 1 = no keys needed |
 
-Groq's free tier caps tokens per minute (about 8K on gpt-oss-120b), so long pages can hit 429s. Retries handle short bursts; lower `LLM_CONCURRENCY` or `MAX_CLAIMS` if runs keep failing.
+Groq's free tier caps tokens per minute, so long pages can hit 429s. Retries handle short bursts; lower `LLM_CONCURRENCY` or `MAX_CLAIMS` if runs keep failing.
 
 The YouTube fallback (videos with no captions) needs Gemini. With Groq only, those videos return a clear error.
 
@@ -65,13 +66,31 @@ The YouTube fallback (videos with no captions) needs Gemini. With Groq only, tho
 
 `GET /api/health` → which provider and keys are set.
 
+## Keeping keys safe
+
+This repo is public, so keys never go in the code, the README or a commit.
+
+- **Local:** put keys in `fact-check/.env`. It is gitignored; only `.env.example` (empty values) is committed.
+- **Render / any host:** paste keys into the host's environment-variable settings, never into `render.yaml`.
+- **GitHub Actions (if added later):** use repository secrets (Settings → Secrets and variables → Actions).
+- **Leaked a key?** Revoke it in the Groq / Exa / Google AI Studio dashboard and make a new one. Deleting the commit doesn't make it safe.
+
+Check before pushing: `git status` should never list `.env`.
+
 ## Deploy (Render)
 
-`render.yaml` is included (service root is `fact-check/`; move the file to the repo root or point Render at it): free web service, set `GROQ_API_KEY` and `EXA_API_KEY` in the dashboard (`GEMINI_API_KEY` optional).
+1. New → Blueprint, pick this repo. `render.yaml` lives in `fact-check/`, so either point Render at that path or create a Web Service by hand with **Root Directory** `fact-check`, build `pip install -r requirements.txt`, start `uvicorn app.main:app --host 0.0.0.0 --port $PORT`.
+2. In the service's **Environment** tab set `GROQ_API_KEY` and `EXA_API_KEY` (`GEMINI_API_KEY` optional).
+3. Free instances sleep when idle, so the first request after a while is slow.
+
+## Status
+
+Tested offline only (mock model, mock search, saved pages). Live links and real Groq / Exa calls haven't been run yet.
 
 ## Tests
 
 ```bash
+cd fact-check
 pip install -r requirements-dev.txt
 pytest -q
 ```
